@@ -3,4 +3,5 @@
 <img src="https://github.githubassets.com/images/mona-loading-default.gif" width="50px" align="right">
 
 중1 **김하준**입니다.\
-Gravata 프로필: https://gravatar.com/bokdoli
+[![Gravatar 프로필](https://img.shields.io/badge/Gravatar_프로필-blue?style=for-the-badge&logo=gravatar&logoColor=white)](여기에_링크_주소)
+
