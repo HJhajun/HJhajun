@@ -2,6 +2,5 @@
 
 <img src="https://github.githubassets.com/images/mona-loading-default.gif" width="50px" align="right">
 
-코딩과 음악을 좋아하는 중1 **김하준**입니다.\
+코딩과 작곡, 디자인을 즐기는 중2 **김하준**입니다.\
 [![Gravatar 프로필](https://img.shields.io/badge/Gravatar_프로필-blue?style=for-the-badge&logo=gravatar&logoColor=white)](https://gravatar.com/bokdoli)
-
